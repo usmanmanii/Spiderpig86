@@ -4,7 +4,9 @@
   "description": "Personal README.",
   "main": "index.js",
   "scripts": {
-    "start": "node index.js",
+    "guard": "node scripts/git-guard.mjs",
+    "guard:install": "node scripts/git-guard.mjs install",
+    "start": "node init && node index.js",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "repository": {
